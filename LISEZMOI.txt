@@ -1,0 +1,39 @@
+GROMA VR — visite en casque d'un pack créé dans Groma PC (version 69, 04/12/2026)
+
+DÉPLOIEMENT (application installable, fonctionne hors ligne)
+1. Copiez le CONTENU de ce dossier (sauf « exemples ») sur un serveur web en HTTPS (obligatoire : les capteurs
+   de mouvement du téléphone ne fonctionnent qu'en HTTPS), par exemple https://votre-domaine/groma-vr/
+   Fichiers : groma-vr.html, groma-vr.webmanifest, groma-vr-sw.js, les 2 icônes, index.html, .htaccess.
+2. Android (Chrome) : ouvrez l'adresse, puis menu ⋮ › « Installer l'application ».
+   iPhone / iPad (Safari) : ouvrez l'adresse, puis Partager ⬆ › « Sur l'écran d'accueil ». Indispensable pour le casque :
+   sur iPhone, seule l'application ajoutée à l'écran d'accueil occupe tout l'écran.
+3. Serveur Apache : le fichier .htaccess fourni règle le type du manifeste. Nginx : ajoutez
+   « application/manifest+json webmanifest; » aux types MIME et « Cache-Control: no-cache » pour groma-vr-sw.js.
+   Cache de l'application : groma-vr-v13.
+
+EXEMPLES (à copier sur le téléphone, puis Groma VR › « Ouvrir un pack VR »)
+- Plateforme Atlas Nord.groma-vr (11 Mo) : site logistique, repères, photos, 3 vues 360°.
+- Plateforme logistique Horizon.groma-vr (79 Mo) : bâtiment complet sur 5 niveaux (on circule par l'escalier,
+  les rampes et l'ascenseur), bureaux R+1 / R+2 et sous-sols. Réglage léger de la boîte d'export de Groma PC
+  (sans les vues enregistrées) ; un téléphone récent est conseillé.
+- Centre de données Hélios.groma-vr (12 Mo) : salles informatiques à voyants clignotants, à voir de nuit.
+- Marché du Pont.groma-vr (11 Mo) : supermarché, rayons, caisses et parking à ombrières.
+- Dépôt Rempart.groma-vr (18 Mo) : site de défense fictif en clairière, miradors et hélisurface.
+
+UTILISATION
+- Créez le pack dans Groma PC (bouton « 🥽 Pack VR ») : choisissez niveaux, vues, calques, familles d'objets
+  et médias ; la taille du fichier est estimée avant l'export. Visez moins de 100 Mo pour un téléphone.
+- Copiez-le sur le téléphone, ouvrez-le dans Groma VR, « Lancer dans le casque » (Cardboard, VR Box…)
+  ou « Visite sans casque ». Le pack est vérifié à chaque ouverture (abîmé, incomplet, trop lourd).
+- Depuis Fichiers, Drive ou une messagerie : « Partager » › Groma VR (application installée).
+- Option « Garder ce pack sur ce téléphone » (désactivée par défaut) : le pack se rouvre depuis l'accueil,
+  et se supprime d'un toucher. Sinon, rien n'est conservé sur le téléphone.
+- Anciens packs « .metator-vr » toujours lisibles.
+
+IPHONE / IPAD
+- Au lancement dans le casque, touchez « Autoriser » (mouvement et orientation). En cas de refus : fermez et rouvrez
+  Groma VR. Désactivez le verrou de rotation et tournez le téléphone en paysage : Groma VR le demande s'il est en portrait.
+- Pas de vibration pendant le rejeu des intrusions. « Garder ce pack » fonctionne aussi sur les iOS plus anciens.
+- Mémoire : sur un iPhone ancien, préférez des packs de moins de 50 Mo (les exemples Hélios, Marché du Pont et Dépôt
+  Rempart conviennent ; Horizon, 79 Mo, demande un téléphone récent).
+- Aide pas à pas sur l'accueil de Groma VR : « ❓ Aide (iPhone, Android) ».
