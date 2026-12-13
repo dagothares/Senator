@@ -37,3 +37,21 @@ IPHONE / IPAD
 - Mémoire : sur un iPhone ancien, préférez des packs de moins de 50 Mo (les exemples Hélios, Marché du Pont et Dépôt
   Rempart conviennent ; Horizon, 79 Mo, demande un téléphone récent).
 - Aide pas à pas sur l'accueil de Groma VR : « ❓ Aide (iPhone, Android) ».
+
+SURBRILLANCE (version 75)
+- Les équipements de sûreté du pack s'illuminent par famille (halo, faisceau, onde au sol), en flash à l'arrivée
+  sur un plan ou en permanence selon le réglage de Groma PC. Menu aux pieds « ✨ Surbrillance » : permanente, flash,
+  éteinte. Viser un équipement proche ouvre sa fiche (caractéristiques, état, observations).
+
+VUE CAMÉRA (version 76)
+- Dans la fiche d'une caméra : « 👁 Vue caméra ». On se retrouve à l'œil de la caméra : le cadre de son image reste fixe,
+  ce qui est hors de l'image est voilé, et ce qu'elle voit est teinté selon la densité de pixels (calculée dans Groma PC,
+  obstacles compris). On peut regarder hors du cadre ; « Sortir de la caméra » (sous le cadre ou aux pieds) ou Retour
+  ramène là où l'on était. Version 77 : lignes au sol aux distances DORI (Identification, Reconnaissance,
+  Observation, Détection), listées aussi dans le message d'entrée.
+
+SAUT EN PARACHUTE (version 79)
+- Menu aux pieds (ou menu de la télécommande) : « 🪂 Parachute ». On embarque dans un avion cargo qui survole le site,
+  rampe arrière ouverte : « Sauter ! » quand on veut (sinon saut automatique en fin de survol). Chute libre : on file
+  vers où l'on regarde (↑ piquer, ↓ freiner) ; « Ouvrir » ou OK, ouverture automatique à 120 m. Sous voile : on vire
+  vers le regard, une cible orange montre où l'on va se poser ; les toits sont évités. Retour = annuler le saut.
