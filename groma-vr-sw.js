@@ -1,6 +1,6 @@
 /* Groma VR — service worker : l'application s'ouvre même sans réseau.
    Les packs ne sont jamais mis en cache ici (un pack partagé n'y passe qu'un instant ; « Garder ce pack » utilise l'espace privé de l'application). */
-const CACHE = 'groma-vr-v17';
+const CACHE = 'groma-vr-v98';   // numéro remplacé au build (build.py)
 const FILES = ['groma-vr.html', 'groma-vr.webmanifest', 'groma-vr-icon-192.png', 'groma-vr-icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));

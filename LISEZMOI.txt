@@ -1,4 +1,4 @@
-GROMA VR — visite en casque d'un pack créé dans Groma PC (version 69, 04/12/2026)
+GROMA VR — visite en casque d'un pack créé dans Groma PC (version 89, 14/12/2026)
 
 DÉPLOIEMENT (application installable, fonctionne hors ligne)
 1. Copiez le CONTENU de ce dossier (sauf « exemples ») sur un serveur web en HTTPS (obligatoire : les capteurs
@@ -9,16 +9,45 @@ DÉPLOIEMENT (application installable, fonctionne hors ligne)
    sur iPhone, seule l'application ajoutée à l'écran d'accueil occupe tout l'écran.
 3. Serveur Apache : le fichier .htaccess fourni règle le type du manifeste. Nginx : ajoutez
    « application/manifest+json webmanifest; » aux types MIME et « Cache-Control: no-cache » pour groma-vr-sw.js.
-   Cache de l'application : groma-vr-v13.
+   Cache de l'application : groma-vr-v19.
 
-EXEMPLES (à copier sur le téléphone, puis Groma VR › « Ouvrir un pack VR »)
+EXEMPLES (packs régénérés le 13/12/2026 avec Groma PC v82 ; à copier sur le téléphone, puis Groma VR › « Ouvrir un pack VR »)
 - Plateforme Atlas Nord.groma-vr (11 Mo) : site logistique, repères, photos, 3 vues 360°.
-- Plateforme logistique Horizon.groma-vr (79 Mo) : bâtiment complet sur 5 niveaux (on circule par l'escalier,
-  les rampes et l'ascenseur), bureaux R+1 / R+2 et sous-sols. Réglage léger de la boîte d'export de Groma PC
-  (sans les vues enregistrées) ; un téléphone récent est conseillé.
-- Centre de données Hélios.groma-vr (12 Mo) : salles informatiques à voyants clignotants, à voir de nuit.
+- Plateforme logistique Horizon (léger).groma-vr (22 Mo) : bâtiment complet sur 5 niveaux (on circule par l'escalier,
+  les rampes et l'ascenseur), bureaux R+1 / R+2 et sous-sols ; sans les rayonnages ni la végétation pour rester
+  léger. La version complète (avec rayonnages, végétation et la vue éclatée, 92 Mo) est fournie à part.
+- Centre de données Hélios.groma-vr (13 Mo) : salles informatiques à voyants clignotants, à voir de nuit.
 - Marché du Pont.groma-vr (11 Mo) : supermarché, rayons, caisses et parking à ombrières.
-- Dépôt Rempart.groma-vr (18 Mo) : site de défense fictif en clairière, miradors et hélisurface.
+- Dépôt Rempart.groma-vr (19 Mo) : site de défense fictif en clairière, miradors et hélisurface.
+
+NOUVEAU DANS LA VERSION 98 : NUMÉRO DE VERSION À L'ACCUEIL
+- Le premier écran affiche « Version 98 · build du 20/12/2026 17:35 » : vérifiez que vous avez bien la dernière version.
+
+NOUVEAU DANS LA VERSION 96 : VISÉE PLUS FLUIDE
+- Viser une bulle, un bouton ou un endroit au sol est plus stable : les petits mouvements de tête ne font plus
+  repartir le décompte à zéro. Si le regard glisse un instant hors de la cible, le décompte reprend où il en était.
+
+NOUVEAU DANS LA VERSION 95 : MINI DRONE
+- Menu « 🛸 Mini drone » : on vole librement dans la maquette. Le drone va où vous regardez (un peu vers le haut :
+  il monte ; un peu vers le bas : il descend) et traverse murs et toits.
+- Vitesse : ↑ ↓ de la télécommande (surplace, 1 · 2,5 · 5 · 9 · 15 m/s). OK : surplace / repartir. Retour : atterrir.
+  Regardez franchement vers le bas : le drone s'arrête et affiche − / + / surplace / atterrir.
+- Sans casque : glissez le doigt pour diriger, manette de gaz à droite de l'écran.
+- Réglages du casque › « Mesure de fluidité » : images par seconde affichées pendant la visite.
+
+NOUVEAU DANS LA VERSION 94 : LA CAMÉRA NE VOIT PLUS SON SUPPORT
+- « 👁 Vue caméra » : le mât, la potence ou le coffret qui porte la caméra ne sont plus dessinés devant l'objectif.
+  Refaites le pack VR depuis Groma PC (version 94) pour en profiter.
+
+NOUVEAU DANS LA VERSION 89 : CENTRE DE SUPERVISION
+- Les écrans de la salle de supervision montrent leurs images (caméras du site, plan, main courante).
+- Menu aux pieds « 🖥️ Poste » : s'asseoir à chaque poste, face au mur d'images. Refaites le pack depuis Groma PC 89.
+
+NOUVEAU DANS LA VERSION 88 : FAISCEAUX DE DÉTECTION
+- Barrières infrarouges (faisceaux lumineux animés), hyperfréquence (lobe), câbles de clôture et enterrés,
+  radars (balayage) et lidars (nappes laser), détecteurs volumétriques, éclairage : comme dans Groma PC.
+- Menu aux pieds « 📡 Faisceaux » pour les masquer ou les afficher. Affichés au départ si le pack a été
+  créé avec « 📡 Faisceaux › Tous » dans Groma PC. Refaites le pack depuis Groma PC version 88.
 
 UTILISATION
 - Créez le pack dans Groma PC (bouton « 🥽 Pack VR ») : choisissez niveaux, vues, calques, familles d'objets
@@ -35,7 +64,7 @@ IPHONE / IPAD
   Groma VR. Désactivez le verrou de rotation et tournez le téléphone en paysage : Groma VR le demande s'il est en portrait.
 - Pas de vibration pendant le rejeu des intrusions. « Garder ce pack » fonctionne aussi sur les iOS plus anciens.
 - Mémoire : sur un iPhone ancien, préférez des packs de moins de 50 Mo (les exemples Hélios, Marché du Pont et Dépôt
-  Rempart conviennent ; Horizon, 79 Mo, demande un téléphone récent).
+  Rempart conviennent ; Horizon complet, 92 Mo, demande un téléphone récent).
 - Aide pas à pas sur l'accueil de Groma VR : « ❓ Aide (iPhone, Android) ».
 
 SURBRILLANCE (version 75)
@@ -50,8 +79,22 @@ VUE CAMÉRA (version 76)
   ramène là où l'on était. Version 77 : lignes au sol aux distances DORI (Identification, Reconnaissance,
   Observation, Détection), listées aussi dans le message d'entrée.
 
-SAUT EN PARACHUTE (version 79)
-- Menu aux pieds (ou menu de la télécommande) : « 🪂 Parachute ». On embarque dans un avion cargo qui survole le site,
-  rampe arrière ouverte : « Sauter ! » quand on veut (sinon saut automatique en fin de survol). Chute libre : on file
-  vers où l'on regarde (↑ piquer, ↓ freiner) ; « Ouvrir » ou OK, ouverture automatique à 120 m. Sous voile : on vire
-  vers le regard, une cible orange montre où l'on va se poser ; les toits sont évités. Retour = annuler le saut.
+SAUT EN PARACHUTE (version 84)
+- Menu aux pieds (ou menu de la télécommande) : « 🪂 Parachute ». Chute libre de très haut (environ 1 300 m au-dessus
+  du site) pendant 20 secondes : on file vers où l'on regarde (↑ piquer, ↓ freiner). Ensuite « Ouvrir » ou OK
+  (ouverture automatique 8 s plus tard, ou à 150 m du sol). Sous voile : on découvre le site d'en haut, on vire vers
+  le regard, une cible orange montre où l'on va se poser ; les toits sont évités. Retour = annuler le saut.
+
+CHAMPS DE VISION DES CAMÉRAS (version 84)
+- Menu « 📷 Champs » : « Tout », « Rien » ou une case par caméra ; les surfaces vues par chaque caméra cochée sont
+  teintées selon la densité de pixels (référentiel choisi dans Groma PC). Aussi depuis la fiche d'une caméra :
+  « Afficher son champ de vision ». Le choix est gardé sur le téléphone, pour chaque pack.
+
+NETTETÉ DANS LE CASQUE (version 85)
+- Avant la première visite d'un client : « ⚙️ Réglages du casque › 🎯 Mire de réglage du casque ». Dans le casque,
+  tournez la molette de mise au point jusqu'à ce que les textes et les bandes fines soient nets ; avec ← → (ou les bords
+  gauche / droit de l'écran au doigt) réglez l'écart des lentilles jusqu'à ce que les deux croix jaunes n'en fassent
+  qu'une ; ↑ ↓ change la correction des lentilles (les lignes doivent rester droites). OK enregistre, Retour annule.
+  Aussi pendant la visite : menu « 🎯 Réglage du casque ».
+- L'image est calculée à la définition de l'écran et suréchantillonnée pour les lentilles ; le centrage de chaque image
+  est automatique (taille de l'écran et écart des lentilles). Qualité « Économie » pour un vieux téléphone.
